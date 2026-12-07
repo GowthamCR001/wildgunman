@@ -8242,7 +8242,6 @@ html, body {
     }
 }
 
-
 /* ========================================================
    SUPREME MOBILE RESPONSIVENESS & DARK OBSIDIAN NAVBAR
    ======================================================== */
@@ -8614,5 +8613,180 @@ html, body {
         height: 44px !important;
         font-size: 16px !important;
         z-index: 9999 !important;
+    }
+}
+
+/* ==============================================
+   404 Error & Access Suspended Page Styling
+================================================= */
+.sis-error-404-section {
+    position: relative;
+    padding: 110px 0 130px;
+    background: radial-gradient(ellipse at center, rgba(0, 240, 255, 0.08) 0%, rgba(8, 10, 16, 0.98) 70%, #080a10 100%);
+    overflow: hidden;
+}
+
+.sis-error-404-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+    background-size: 50px 50px;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.sis-error-404-content {
+    position: relative;
+    z-index: 2;
+    max-width: 820px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.sis-error-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 20px;
+    background: rgba(255, 75, 75, 0.12);
+    border: 1px solid rgba(255, 75, 75, 0.35);
+    border-radius: 50px;
+    color: #ff5b5b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    box-shadow: 0 0 20px rgba(255, 75, 75, 0.2);
+}
+
+.sis-error-badge i {
+    animation: blinkAlert 1.5s infinite;
+}
+
+@keyframes blinkAlert {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.sis-error-glitch-code {
+    font-size: clamp(90px, 16vw, 170px);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: 4px;
+    color: #00f0ff;
+    text-shadow: 0 0 25px rgba(0, 240, 255, 0.6), 0 0 50px rgba(0, 240, 255, 0.25);
+    margin-bottom: 20px;
+    font-family: 'Red Hat Display', sans-serif;
+    position: relative;
+    display: inline-block;
+}
+
+.sis-error-glitch-code span {
+    color: #ff5b5b;
+    text-shadow: 0 0 25px rgba(255, 91, 91, 0.6);
+}
+
+.sis-error-title {
+    font-size: clamp(26px, 4vw, 42px);
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 20px;
+    line-height: 1.25;
+}
+
+.sis-error-description {
+    font-size: 17px;
+    color: #b4bfd0;
+    line-height: 1.7;
+    margin-bottom: 35px;
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sis-error-status-box {
+    background: rgba(14, 18, 28, 0.9);
+    border: 1px solid rgba(0, 240, 255, 0.22);
+    border-radius: 12px;
+    padding: 20px 25px;
+    margin: 0 auto 40px;
+    max-width: 640px;
+    text-align: left;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+}
+
+.sis-error-status-box .status-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 14px;
+}
+
+.sis-error-status-box .status-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.sis-error-status-box .status-label {
+    color: #8898aa;
+    font-weight: 500;
+}
+
+.sis-error-status-box .status-value {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.sis-error-status-box .status-value.restricted {
+    color: #ff5b5b;
+}
+
+.sis-error-status-box .status-value.cyan {
+    color: #00f0ff;
+}
+
+.sis-error-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.sis-error-actions .sis-btn-default {
+    padding: 14px 28px;
+    font-size: 15px;
+}
+
+@media (max-width: 767px) {
+    .sis-error-404-section {
+        padding: 70px 0 90px;
+    }
+    .sis-error-status-box {
+        padding: 16px 18px;
+    }
+    .sis-error-status-box .status-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        padding: 8px 0;
+    }
+    .sis-error-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+    .sis-error-actions .sis-btn-default {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
     }
 }
